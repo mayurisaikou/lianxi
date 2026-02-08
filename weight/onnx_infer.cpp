@@ -223,6 +223,7 @@ void drawDetections(cv::Mat &image, const std::vector<Detection> &detections) {
   }
 }
 
+/*
 int main(int argc, char *argv[]) {
   // 默认路径，可以通过命令行参数修改
   std::string modelPath = "/home/as/hw/as_training-2025/weight/best.onnx";
@@ -272,3 +273,4 @@ int main(int argc, char *argv[]) {
 
     return 0;
 }
+*/
